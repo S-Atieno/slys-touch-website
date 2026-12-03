@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sly's Touch | That Girrrrl !</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <img src="logo.png.jpeg" class="mini-logo">
+  <span>Nchriru, Meru university • Mon - Sat 8am - 8pm • Book Now: 0712260575</span>
+  <a href="https://wa.me/254712260575" target="_blank">WhatsApp Me</a>
+</div>
+
+<!-- HERO SLIDER LIKE MUST -->
+<header class="hero-slider">
+  <div class="slides">
+    <img src="work6.jpg.jpeg" class="slide active">
+    <img src="work1.jpg.jpeg" class="slide">
+    <img src="work4.jpg.jpeg" class="slide">
+    <img src="work5.jpg.jpeg" class="slide">
+    <img src="work2.jpg.jpeg" class="slide">
+    <img src="work3.jpg.jpeg" class="slide">
+  </div>
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <img src="logo.png.jpeg" class="big-logo">
+    <h1 class="slanted">SLY'S TOUCH</h1>
+    <p class="slogan">✨ EVERY STYLE HAS A TOUCH OF ELEGANCE ✨</p>
+    <p class="hero-desc"><b>YOU</b> • <b>ME</b> • <b>THAT GIRL</b> •</p>
+    <div class="hero-btns">
+      <a href="#book" class="btn">BOOK NOW</a>
+      <a href="#gallery" class="btn-white">TOUCHES OF SLY →</a>
+    </div>
+  </div>
+
+  <div class="dots">
+    <span class="dot active" onclick="goSlide(0)"></span>
+    <span class="dot" onclick="goSlide(1)"></span>
+    <span class="dot" onclick="goSlide(2)"></span>
+    <span class="dot" onclick="goSlide(3)"></span>
+  </div>
+</header>
+
+<!-- MARQUEE - MOVING TEXT LIKE MUST -->
+<div class="marquee">
+  <marquee>🔥 KNOTLESS BRAIDS • TWIST OUTS • SPRING TWISTS • AFRO BULKS • CORNROWS • MIRACLEKNOTS • BOHO BRAIDS . CROTCHETS .🔥</marquee>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>My Touches</h2>
+  <div class="grid">
+  <div class="card" onclick="filterGallery('knotless')">
+    <h3>Knotless Braids/Twists</h3><b>Ksh.500</b><br><button class="btn">View Knotless Gallery →</button>
+  </div>
+  <div class="card" onclick="filterGallery('boxbraids')">
+    <h3>Box Braids</h3><b>Ksh.500</b><br><button class="btn">View Box Braids Gallery →</button>
+  </div>
+  <div class="card" onclick="filterGallery('spring twists')">
+    <h3>Spring twists(Afro bulks/Natural twists/Gazegals)</h3><b>Ksh.600</b><br><button class="btn">View Spring Gallery →</button>
+  </div>
+  <div class="card" onclick="filterGallery('natural')">
+    <h3>Natural Hair twistouts</h3><b>Ksh.400</b><br><button class="btn">View Natural Hair Gallery →</button>
+  </div>
+  <div class="card" onclick="filterGallery('cornrows')">
+    <h3>Cornrows</h3><b>Ksh.500</b><br><button class="btn">View Cornrows Gallery →</button>
+  </div>
+  <div class="card" onclick="filterGallery('miracle knots')">
+    <h3>Miracle knots</h3><b>Ksh.500</b><br><button class="btn">View Miracle knots Gallery →</button>
+  </div>
+  <div class="card" onclick="filterGallery('crotchets')">
+    <h3>Crotchets</h3><b>Ksh.500</b><br><button class="btn">View Crotchets Gallery →</button>
+  </div>
+</div>
+</section>
+
+<!-- GALLERY SLIDER TOO -->
+<section id="gallery">
+  <h2 id="gallery-title">Every Gurrl Deserves Sly's Touch</h2>
+  <p class="center">
+    <button class="btn" onclick="filterGallery('all')">All</button>
+    <button class="btn" onclick="filterGallery('knotless')">Knotless</button>
+    <button class="btn" onclick="filterGallery('boxbraids')">Box Braids</button>
+    <button class="btn" onclick="filterGallery('cornrows')">Cornrows</button>
+    <button class="btn" onclick="filterGallery('natural')">Natural Hair twistouts</button>
+    <button class="btn" onclick="filterGallery('spring twists')">Spring twists</button>
+    <button class="btn" onclick="filterGallery('miracle knots')">Miracle knots</button>
+    <button class="btn" onclick="filterGallery('crotchets')">Crotchets</button>
+  </p><br>
+  <div class="gallery-slider">
+    <!-- CHANGE data-type to match YOUR photo -->
+    <img src="work6.jpg.jpeg" data-type="spring twists">
+    <img src="work4.jpg.jpeg" data-type="spring twists">
+    <img src="work2.jpg.jpeg" data-type="knotless">
+    <img src="work1.jpg.jpeg" data-type="spring twist">
+    <img src="work3.jpg.jpeg" data-type="knotless">
+    <img src="work5.jpg.jpeg" data-type="spring twists">
+    <img src="work7.jpg.jpeg" data-type="knotless">
+    <img src="work8.jpg.jpeg" data-type="knotless">
+    <img src="work11.jpg.jpeg" data-type="cornrows">
+    <img src="work12.jpg.jpeg" data-type="cornrows">
+    <img src="work13.jpg.jpeg" data-type="cornrows">
+    <img src="work14.jpg.jpeg" data-type="crotchets">
+    <img src="work15.jpg.jpeg" data-type="crotchets">
+    <img src="work16.jpg.jpeg" data-type="crotchets">
+    <img src="work17.jpg.jpeg" data-type="knotless">
+    <img src="work18.jpg.jpeg" data-type="miracle knots">
+    <img src="work19.jpg.jpeg" data-type="boxbraids">
+    <img src="work20.jpg.jpeg" data-type="miracle knots">
+    <img src="work21.jpg.jpeg" data-type="natural">
+    <img src="work22.jpg.jpeg" data-type="natural">
+    <img src="work23.jpg.jpeg" data-type="cornrows">
+    <img src="work24.jpg.jpeg" data-type="natural">
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="book">
+  <h2>Book Your Appointment</h2>
+  <form onsubmit="bookNow(event)">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <select id="service" required><option value="">Choose Service</option><option>Spring twists</option><option>Knotless Braids</option><option>Natural Hair twistouts</option><option>Cornrows</option></select>
+    <input type="date" id="date" required>
+    <button type="submit" class="btn">Book on WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  <img src="logo.png.jpeg" class="footer-logo">
+  <h3>SLY'S TOUCH</h3>
+  <p>Nchiru, Meru university| © 2026 Sly's Touch</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
